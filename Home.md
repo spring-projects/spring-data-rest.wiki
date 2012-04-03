@@ -1,1 +1,1 @@
-* [Getting Started](wiki/Getting-Started)
+* [Spring Data JPA Repository Web Exporter](wiki/Getting-Started)
