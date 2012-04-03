@@ -94,8 +94,8 @@ The "rel" of these links will be the simple class name of the entity managed by 
 
 Following these links will give your user agent a chunk of JSON that represents the entity. Besides properly handling nested objects and simple values, the web exporter will show relationships between entities using links just like those presented previously.
 
-Issuing a GET to `http://localhost:8080/data/person/1` will give you:
-
+    GET http://localhost:8080/data/person/1
+    
     {
       "name" : "John Doe",
       "_links" : [ {
@@ -112,3 +112,17 @@ Issuing a GET to `http://localhost:8080/data/person/1` will give you:
     }
 
 This entity has a simple String value called "name", and two relationships to other entities ("profiles", and "addresses"). Note that the "rel" value of the link corresponds to the property name of the @Entity.
+
+Following the links for the "profiles" property, gives us a list of links to the actual entities that are referenced by this relationship:
+
+    GET http://localhost:8080/data/person/1/profiles
+    
+    {
+      "profiles" : [ {
+        "rel" : "twitter",
+        "href" : "http://localhost:8080/data/person/1/profiles/1"
+      }, {
+        "rel" : "facebook",
+        "href" : "http://localhost:8080/data/person/1/profiles/2"
+      } ]
+    }
