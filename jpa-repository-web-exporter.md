@@ -80,7 +80,7 @@ The "rel" of the link will match the exposed name of the repository. Your applic
 
 Similarly, if you issue a GET to `http://localhost:8080/data/person`, you should get back a list of entities exposed at this resource (as returned by the CrudRepository.findAll method).
 
-    GET http://localhost:8080/data/person
+    curl -v http://localhost:8080/data/person
     
     {
       "_links" : [ {
@@ -96,7 +96,7 @@ The "rel" of these links will be the simple class name of the entity managed by 
 
 Following these links will give your user agent a chunk of JSON that represents the entity. Besides properly handling nested objects and simple values, the web exporter will show relationships between entities using links just like those presented previously.
 
-    GET http://localhost:8080/data/person/1
+    curl -v http://localhost:8080/data/person/1
     
     {
       "name" : "John Doe",
@@ -119,7 +119,7 @@ The "self" link will always point to the resource for this entity. Use the "self
 
 Following the links for the "profiles" property, gives us a list of links to the actual entities that are referenced by this relationship:
 
-    GET http://localhost:8080/data/person/1/profiles
+    curl -v http://localhost:8080/data/person/1/profiles
     
     {
       "profiles" : [ {
@@ -133,7 +133,7 @@ Following the links for the "profiles" property, gives us a list of links to the
 
 Retrieving the linked entity gives us a JSON representation of the entity, as well as the "self" link necessary to update and delete the entity.
 
-    GET http://localhost:8080/data/person/1/profiles/1
+    curl -v http://localhost:8080/data/person/1/profiles/1
     
     {
       "_links" : [ {
@@ -148,11 +148,8 @@ Retrieving the linked entity gives us a JSON representation of the entity, as we
 
 To maintain a relationship between two entities, access the resource of the relationship by using the id of the entity as the last element in the resource path. For example, to add a link to a Profile with id 3 to a Person with id 1, issue a POST to the "profiles" resource and include in the body of the request a list of resource paths to entities you want to link to (make sure to use the special Content-Type "text/uri-list" which, as the name implies, is a representation of a list of URIs):
 
-    POST http://localhost:8080/data/person/1/profiles
-    Content-Type: text/uri-list
-    
-    http://localhost:8080/data/profile/3
+    curl -v -X POST -H "Content-Type: text/uri-list" -d "http://localhost:8080/data/profile/3" http://localhost:8080/data/person/1/profiles
 
 You can also delete a relationship by issuing a DELETE request to the resource path that represents the relationship between parent and child entities. For example, to delete a relationship between a Profile entity with an id of 2 and a Person with an id of 1:
 
-    DELETE http://localhost:8080/data/person/1/profiles/2
+    curl -v -X DELETE http://localhost:8080/data/person/1/profiles/2
