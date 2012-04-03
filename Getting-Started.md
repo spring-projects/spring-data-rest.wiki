@@ -80,6 +80,8 @@ The "rel" of the link will match the exposed name of the repository. Your applic
 
 Similarly, if you issue a GET to `http://localhost:8080/data/person`, you should get back a list of entities exposed at this resource (as returned by the CrudRepository.findAll method).
 
+    GET http://localhost:8080/data/person
+    
     {
       "_links" : [ {
         "rel" : "Person",
@@ -113,6 +115,8 @@ Following these links will give your user agent a chunk of JSON that represents 
 
 This entity has a simple String value called "name", and two relationships to other entities ("profiles", and "addresses"). Note that the "rel" value of the link corresponds to the property name of the @Entity.
 
+The "self" link will always point to the resource for this entity. Use the "self" link to access the entity itself if you wish to update or delete the entity.
+
 Following the links for the "profiles" property, gives us a list of links to the actual entities that are referenced by this relationship:
 
     GET http://localhost:8080/data/person/1/profiles
@@ -126,3 +130,18 @@ Following the links for the "profiles" property, gives us a list of links to the
         "href" : "http://localhost:8080/data/person/1/profiles/2"
       } ]
     }
+
+Retrieving the linked entity gives us a JSON representation of the entity, as well as the "self" link necessary to update and delete the entity.
+
+    GET http://localhost:8080/data/person/1/profiles/1
+    
+    {
+      "_links" : [ {
+        "rel" : "self",
+        "href" : "http://localhost:8080/data/profile/1"
+      } ],
+      "type" : "twitter",
+      "url" : "#!/johndoe"
+    }
+
+### Updating relationships
