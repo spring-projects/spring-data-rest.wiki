@@ -1,1 +1,1 @@
-Welcome to the spring-data-rest wiki!
+* [Getting Started]()
