@@ -8,13 +8,13 @@ The Spring Data JPA Repository Web Exporter allows you to export your [JPA Repos
 
 To use the Spring Data Web Exporter, you need to build a WAR file. Start by cloning the base web application project that contains the web.xml file you'll need to run the Web Exporter: [https://github.com/SpringSource/spring-data-rest-webmvc](https://github.com/SpringSource/spring-data-rest-webmvc).
 
-    git clone https://github.com/SpringSource/spring-data-rest-web.git
-    cd spring-data-rest-web
+    git clone https://github.com/SpringSource/spring-data-rest-webmvc.git
+    cd spring-data-rest-webmvc
     ./gradlew war
 
 Deploy the built WAR file to your servlet container:
 
-    cp build/libs/spring-data-rest-webmvc-1.0.0.BUILD-SNAPSHOT.war $TOMCAT_HOME/webapps/data.war
+    cp build/libs/spring-data-rest-webmvc-1.0.0.M1.war $TOMCAT_HOME/webapps/data.war
     cd $TOMCAT_HOME
     bin/catalina.sh run
 
