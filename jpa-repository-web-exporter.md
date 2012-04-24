@@ -106,7 +106,7 @@ If you have a JPA entity in your domain model that looks like...
 
 ### Discoverability
 
-The Web Exporter implements some aspects of the [HATEOS](http://en.wikipedia.org/wiki/HATEOAS) methodology. That means all the services of the web exporter are discoverable and exposed to the client using links.
+The Web Exporter implements some aspects of the [HATEOAS](http://en.wikipedia.org/wiki/HATEOAS) methodology. That means all the services of the web exporter are discoverable and exposed to the client using links.
 
 If you issue an HTTP request to the root of the exporter:
 
