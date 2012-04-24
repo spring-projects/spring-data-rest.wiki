@@ -24,11 +24,11 @@ You can also deploy to a Jetty web container embedded in the build:
 
  The WAR file has a couple example domain classes and exposes a couple repositories by default. You can verify that this configuration is working by issuing an HTTP GET to the root of the web application:
 
-    curl -v http://localhost:8080/spring-data-rest-webvmc/
+    curl -v http://localhost:8080/data/
 
  In return, you should see:
 
-     > GET /spring-data-rest-webmvc/ HTTP/1.1
+     > GET /data/ HTTP/1.1
      > User-Agent: curl/7.19.7 (universal-apple-darwin10.0) libcurl/7.19.7 OpenSSL/0.9.8r zlib/1.2.3
      > Host: localhost:8080
      > Accept: */*
@@ -43,13 +43,13 @@ You can also deploy to a Jetty web container embedded in the build:
      {
        "_links" : [ {
          "rel" : "address",
-         "href" : "http://localhost:8080/spring-data-rest-webmvc/address"
+         "href" : "http://localhost:8080/data/address"
        }, {
          "rel" : "person",
-         "href" : "http://localhost:8080/spring-data-rest-webmvc/person"
+         "href" : "http://localhost:8080/data/person"
        }, {
          "rel" : "profile",
-         "href" : "http://localhost:8080/spring-data-rest-webmvc/profile"
+         "href" : "http://localhost:8080/data/profile"
        } ]
      }
 
