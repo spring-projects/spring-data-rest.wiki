@@ -1,3 +1,5 @@
+### Discuss this on the issue: [Create an extension mechanism](https://github.com/SpringSource/spring-data-rest/issues/1)
+
 Exposing CRUD methods for entities is certainly useful in a lot of situations, but even more useful would be the ability to tie into the exporter's workflow using some kind of extension mechanism in order to influence how objects are persisted, whether they are valid or not, how the object is represented to the user agent, or simply to execute arbitrary business logic (like sending an AMQP message whenever an entity is updated).
 
 The question is: what extension mechanism will prove to be easy to use and extend yet powerful enough to actually accomplish the desired result?
@@ -74,5 +76,4 @@ The domain type can also be specified on the method, not the type, to keep thing
       }
 
     }
-
 
