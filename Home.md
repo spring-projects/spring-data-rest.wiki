@@ -1,8 +1,8 @@
-# Documentation
+Documentation on the Spring Data REST project:
 
 * [Spring Data JPA Repository Web Exporter](wiki/jpa-repository-web-exporter)
 
-# Discussion
+***
 
 We're just getting started with this project, so there's lots we still need to implement and plenty of discussion to be had on how that should be done.
 
