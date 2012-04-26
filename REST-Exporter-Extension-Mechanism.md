@@ -1,4 +1,3 @@
-
 Exposing CRUD methods for entities is certainly useful in a lot of situations, but even more useful would be the ability to tie into the exporter's workflow using some kind of extension mechanism in order to influence how objects are persisted, whether they are valid or not, how the object is represented to the user agent, or simply to execute arbitrary business logic (like sending an AMQP message whenever an entity is updated).
 
 The question is: what extension mechanism will prove to be easy to use and extend yet powerful enough to actually accomplish the desired result?
@@ -49,12 +48,31 @@ If a user wanted to add links to the "_links" section (which are added to the DT
 
 This could also be carried out to ApplicationEvents and have `@RestEventHandler`s that responded to various lifecycle events:
 
-    @RestEventHandler
-    class GenericEventHandler {
+    @RepositoryEventHandler(Person.class)
+    class PersonEventHandler {
 
-      @HandleBeforeSave(Person.class)
+      @HandleBeforeSave
       public void handleBeforeSave(Person p) {
   
       }
   
     }
+    
+The domain type can also be specified on the method, not the type, to keep things together:
+
+    @RepositoryEventHandler
+    class PersonEventHandler {
+
+      @HandleBeforeSave(Person.class)
+      public void personBeforeSave(Person p) {
+
+      }
+
+      @HandleBeforeSave(Address.class)
+      public void addressBeforeSave(Address addr) {
+
+      }
+
+    }
+
+
