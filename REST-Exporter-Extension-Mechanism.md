@@ -46,7 +46,7 @@ If a user wanted to add links to the "_links" section (which are added to the DT
   
     }
 
-This could also be carried out to ApplicationEvents and have `@RestEventHandler`s that responded to various lifecycle events:
+This could also be carried out to ApplicationEvents and have `@RepositoryEventHandler`s that responded to various lifecycle events:
 
     @RepositoryEventHandler(Person.class)
     class PersonEventHandler {
