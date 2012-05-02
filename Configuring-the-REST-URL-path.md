@@ -75,7 +75,7 @@ This would result in a link value of:
     {
       "_links" : [ {
         "rel" : "person.names",
-        "href" : "http://localhost:8080/person/search/findByName"
+        "href" : "http://localhost:8080/people/search/names"
       } ]
     }
 
@@ -94,6 +94,6 @@ This would result in a link value of:
     {
       "_links" : [ {
         "rel" : "people.names",
-        "href" : "http://localhost:8080/person/search/findByName"
+        "href" : "http://localhost:8080/people/search/names"
       } ]
     }
