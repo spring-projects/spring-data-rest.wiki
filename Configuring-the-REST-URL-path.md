@@ -31,6 +31,8 @@ This would be exposed under the URL:
 
     http://localhost:8080/person/search/findByName
 
+_NOTE: All query method resources are exposed under the resource `search`._
+
 To change the segment of the URL under which this query method is exposed, use the `@RestResource` annotation again:
 
     @RestResource(path = "people")
