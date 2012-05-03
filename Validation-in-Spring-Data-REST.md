@@ -26,4 +26,16 @@ If any errors are found during validation, a [RepositoryConstraintViolationExcep
 
 ### Advanced Configuration
 
-If you need a little more control over how the Validators are wired, you can instantiate a [ValidatingRepositoryEventListener](blob/master/spring-data-rest-repository/src/main/java/org/springframework/data/rest/repository/context/ValidatingRepositoryEventListener.java)
+If you need a little more control over how the Validators are wired, you can instantiate a [ValidatingRepositoryEventListener](blob/master/spring-data-rest-repository/src/main/java/org/springframework/data/rest/repository/context/ValidatingRepositoryEventListener.java) yourself and use a Map of Validators to their event names:
+
+    <bean class="org.springframework.data.rest.repository.context.ValidatingRepositoryEventListener">
+      <property name="validators">
+        <map>
+          <entry key="beforeSave">
+            <list>
+              <bean class="org.springframework.data.rest.test.webmvc.PersonValidator"/>
+            </list>
+          </entry>
+        </map>
+      </property>
+    </bean>
