@@ -4,8 +4,26 @@ Integrating validation with the Spring Data REST Exporter is as easy as simply d
 
 For example, to validate entities before they are saved to the Repository, you only need to define a Validator instance in your ApplicationContext with a name that starts with "beforeSave".
 
+    <!--
+      This validator will be picked up automatically. The default configuration is to look at the bean name
+      and figure out what event you're interested in. This validator is interested in 'beforeSave' events
+      because the word 'beforeSave' appears in the first part of the bean name. It recognizes:
+
+        - beforeSave
+        - afterSave
+        - beforeDelete
+        - afterDelete
+        - beforeLinkSave
+        - afterLinkSave
+
+      What you put after that doesn't matter, you just need to make the bean name unique, of course.
+    -->
     <bean id="beforeSavePersonValidator" class="com.mycompany.domain.validators.PersonValidator"/>
 
 All the events dicussed in [Handling ApplicationEvents in the REST Exporter](wiki/Handling-ApplicationEvents-in-the-REST-Exporter) can be validated.
 
-If any errors are found during validation, a RepositoryConstraintViolationException will be thrown, resulting in a 400 Bad Request.
+If any errors are found during validation, a [RepositoryConstraintViolationException](blob/master/spring-data-rest-repository/src/main/java/org/springframework/data/rest/repository/RepositoryConstraintViolationException.java) will be thrown, resulting in a 400 Bad Request.
+
+### Advanced Configuration
+
+If you need a little more control over how the Validators are wired, you can instantiate a [ValidatingRepositoryEventListener](blob/master/spring-data-rest-repository/src/main/java/org/springframework/data/rest/repository/context/ValidatingRepositoryEventListener.java)
