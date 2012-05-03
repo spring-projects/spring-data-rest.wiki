@@ -7,3 +7,5 @@ For example, to validate entities before they are saved to the Repository, you o
     <bean id="beforeSavePersonValidator" class="com.mycompany.domain.validators.PersonValidator"/>
 
 All the events dicussed in [Handling ApplicationEvents in the REST Exporter](wiki/Handling-ApplicationEvents-in-the-REST-Exporter) can be validated.
+
+If any errors are found during validation, a RepositoryConstraintViolationException will be thrown, resulting in a 400 Bad Request.
