@@ -121,7 +121,6 @@ To skip exporting a query method:
 Or to skip exporting a field:
 
     @Entity
-    @RestResource(exported = false)
     public class Person {
       @Id @GeneratedValue private Long id;
       @OneToMany
