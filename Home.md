@@ -1,6 +1,6 @@
 Documentation on the Spring Data REST project:
 
-* [Spring Data JPA Repository Web Exporter](wiki/jpa-repository-web-exporter)
+* [JPA Repository REST Exporter](wiki/JPA-Repository-REST-Exporter)
 * [Handling ApplicationEvents in the REST Exporter](wiki/Handling-ApplicationEvents-in-the-REST-Exporter)
 * [Validation in Spring Data REST](wiki/Validation-in-Spring-Data-REST)
 * [Configuring the REST URL path](wiki/Configuring-the-REST-URL-path)
