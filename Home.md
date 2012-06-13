@@ -1,6 +1,7 @@
 Documentation on the Spring Data REST project:
 
 * [JPA Repository REST Exporter](wiki/JPA-Repository-REST-Exporter)
+* [Example API usage with curl] (wiki/Example-API-usage-with-curl)
 * [Handling ApplicationEvents in the REST Exporter](wiki/Handling-ApplicationEvents-in-the-REST-Exporter)
 * [Validation in Spring Data REST](wiki/Validation-in-Spring-Data-REST)
 * [Configuring the REST URL path](wiki/Configuring-the-REST-URL-path)
