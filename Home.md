@@ -5,6 +5,7 @@ Documentation on the Spring Data REST project:
 * [Handling ApplicationEvents in the REST Exporter](wiki/Handling-ApplicationEvents-in-the-REST-Exporter)
 * [Validation in Spring Data REST](wiki/Validation-in-Spring-Data-REST)
 * [Configuring the REST URL path](wiki/Configuring-the-REST-URL-path)
+* [Paging and Sorting](wiki/Paging-and-Sorting)
 
 ***
 
