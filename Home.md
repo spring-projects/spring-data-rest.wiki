@@ -6,6 +6,7 @@ Documentation on the Spring Data REST project:
 * [Validation in Spring Data REST](wiki/Validation-in-Spring-Data-REST)
 * [Configuring the REST URL path](wiki/Configuring-the-REST-URL-path)
 * [Paging and Sorting](wiki/Paging-and-Sorting)
+* [Adding Spring Data REST to an existing Spring MVC Application](wiki/Adding-Spring-Data-REST-to-an-existing-Spring-MVC-Application)
 
 ***
 
