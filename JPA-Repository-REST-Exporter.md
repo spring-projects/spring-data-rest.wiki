@@ -131,12 +131,6 @@ Similarly, if you issue a GET to `http://localhost:8080/data/person`, you should
     {
        "results": [ ],
       "_links" : [ {
-        "rel" : "person.Person",
-        "href" : "http://localhost:8080/data/person/1"
-      }, {
-        "rel" : "person.Person",
-        "href" : "http://localhost:8080/data/person/2"
-      }, {
         "rel" : "person.search",
         "href" : "http://localhost:8080/data/person/search"
       } ]
@@ -230,7 +224,7 @@ To query for entities using this search method, add a query parameter to the URL
       "href" : "http://localhost:8080/data/person/1"
     } ]
 
-To change the URL under which the query method is exported or set the name of the query parameter containing the search term, use the new `@RestResource` annotation.
+To change the URL under which the query method is exported or set the name of the query parameter containing the search term, use the `@RestResource` annotation.
 
     @RestResource(path = "people")
     public interface PersonRepository extends CrudRepository<Person, Long> {
