@@ -7,6 +7,7 @@ Documentation on the Spring Data REST project:
 * [Configuring the REST URL path](wiki/Configuring-the-REST-URL-path)
 * [Paging and Sorting](wiki/Paging-and-Sorting)
 * [Adding Spring Data REST to an existing Spring MVC Application](wiki/Adding-Spring-Data-REST-to-an-existing-Spring-MVC-Application)
+* [JSONP Support](wiki/JSONP-Support-in-Spring-Data-REST)
 
 ***
 
