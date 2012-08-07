@@ -125,16 +125,12 @@ An example handler class for these would look something like this:
 		public class PersonRenderHandler {
 
 			@HandleBeforeRenderResources
-			public void handleBeforeRenderResources(ServerHttpRequest request,
-																							RepositoryMetadata repoMeta,
-																							Resources resources) {
+			public void handleBeforeRenderResources(ServerHttpRequest request, RepositoryMetadata repoMeta, Resources resources) {
 				resources.addLink(new SimpleLink("linkAddedByHandler", new URI("http://localhost:8080/linkAddedByHandler"));
 			}
 
 			@HandleBeforeRenderResource
-			public void handleBeforeRenderResource(ServerHttpRequest request,
-																						 RepositoryMetadata repoMeta,
-																						 Resource resource) {
+			public void handleBeforeRenderResource(ServerHttpRequest request, RepositoryMetadata repoMeta, Resource resource) {
 				resource.addLink(new SimpleLink("linkAddedByHandler", new URI("http://localhost:8080/linkAddedByHandler"));
 			}
 
