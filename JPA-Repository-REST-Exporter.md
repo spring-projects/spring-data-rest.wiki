@@ -116,7 +116,7 @@ If you issue an HTTP request to the root of the exporter:
 You'll get back a chunk of JSON that points your user agent to the locations of the exported repositories:
 
     {
-      "_links" : [{
+      "links" : [{
         "rel" : "person",
         "href" : "http://localhost:8080/data/person"
       }]
@@ -129,8 +129,8 @@ Similarly, if you issue a GET to `http://localhost:8080/data/person`, you should
     curl -v http://localhost:8080/data/person
     
     {
-       "results": [ ],
-      "_links" : [ {
+      "content": [ ],
+      "links" : [ {
         "rel" : "person.search",
         "href" : "http://localhost:8080/data/person/search"
       } ]
@@ -144,7 +144,7 @@ Following these links will give your user agent a chunk of JSON that represents 
     
     {
       "name" : "John Doe",
-      "_links" : [ {
+      "links" : [ {
         "rel" : "profiles",
         "href" : "http://localhost:8080/data/person/1/profiles"
       }, {
@@ -182,7 +182,7 @@ Retrieving the linked entity gives us a JSON representation of the entity, as we
     curl -v http://localhost:8080/data/person/1/profiles/1
     
     {
-      "_links" : [ {
+      "links" : [ {
         "rel" : "self",
         "href" : "http://localhost:8080/data/profile/1"
       } ],
@@ -209,7 +209,7 @@ To see what query methods are exported, issue a GET request to the entity resour
     curl -v http://localhost:8080/data/person/search
 
     {
-      "_links" : [ {
+      "links" : [ {
         "rel" : "person.findByName",
         "href" : "http://localhost:8080/data/person/search/findByName"
       } ]
