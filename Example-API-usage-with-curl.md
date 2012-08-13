@@ -30,13 +30,41 @@ Now that we have some links created, let's query them so our user agent can keep
     $ curl -v http://localhost:8080/family/1/members
 
     HTTP/1.1 200 OK
-    Content-Type: application/json;charset=ISO-8859-1
-    Content-Length: 118
+    Content-Type: application/json
+    Content-Length: 943
 
     {
-      "_links" : [ {
-        "rel" : "family.Family.Person.1",
-        "href" : "http://localhost:8080/family/1/members/1"
+      "links" : [ ],
+      "content" : [ {
+        "links" : [ {
+          "rel" : "family.Family.members.Person",
+          "href" : "http://localhost:8080/family/1/members/1"
+        }, {
+          "rel" : "peeps.Person.addresses",
+          "href" : "http://localhost:8080/people/1/addresses"
+        }, {
+          "rel" : "peeps.Person.profiles",
+          "href" : "http://localhost:8080/people/1/profiles"
+        }, {
+          "rel" : "self",
+          "href" : "http://localhost:8080/people/1"
+        } ],
+        "name" : "John Doe"
+      }, {
+        "links" : [ {
+          "rel" : "peeps.Person.addresses",
+          "href" : "http://localhost:8080/people/2/addresses"
+        }, {
+          "rel" : "family.Family.members.Person",
+          "href" : "http://localhost:8080/family/1/members/2"
+        }, {
+          "rel" : "peeps.Person.profiles",
+          "href" : "http://localhost:8080/people/2/profiles"
+        }, {
+          "rel" : "self",
+          "href" : "http://localhost:8080/people/2"
+        } ],
+        "name" : "Jane Doe"
       } ]
     }
 
