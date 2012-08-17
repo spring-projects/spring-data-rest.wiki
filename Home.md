@@ -8,7 +8,7 @@ Documentation on the Spring Data REST project:
 * [Paging and Sorting](wiki/Paging-and-Sorting)
 * [Adding Spring Data REST to an existing Spring MVC Application](wiki/Adding-Spring-Data-REST-to-an-existing-Spring-MVC-Application)
 * [JSONP Support](wiki/JSONP-Support-in-Spring-Data-REST)
-* <a href="wiki/Adding-custom-\\(de\\)serializers-to-Jackson's-ObjectMapper">Adding custom serializers to Jackson's ObjectMapper</a>
+* <a href="wiki/Adding-custom-(de)serializers-to-Jackson's-ObjectMapper">Adding custom serializers to Jackson's ObjectMapper</a>
 
 ***
 
