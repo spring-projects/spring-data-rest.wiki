@@ -1,14 +1,14 @@
 Documentation on the Spring Data REST project:
 
-* [JPA Repository REST Exporter](wiki/JPA-Repository-REST-Exporter)
+* <a href="wiki/Adding-custom-(de)serializers-to-Jackson's-ObjectMapper">Adding custom serializers to Jackson's ObjectMapper</a>
+* [Adding Spring Data REST to an existing Spring MVC Application](wiki/Adding-Spring-Data-REST-to-an-existing-Spring-MVC-Application)
+* [Configuring the REST URL path](wiki/Configuring-the-REST-URL-path)
 * [Example API usage with curl] (wiki/Example-API-usage-with-curl)
 * [Handling ApplicationEvents in the REST Exporter](wiki/Handling-ApplicationEvents-in-the-REST-Exporter)
-* [Validation in Spring Data REST](wiki/Validation-in-Spring-Data-REST)
-* [Configuring the REST URL path](wiki/Configuring-the-REST-URL-path)
-* [Paging and Sorting](wiki/Paging-and-Sorting)
-* [Adding Spring Data REST to an existing Spring MVC Application](wiki/Adding-Spring-Data-REST-to-an-existing-Spring-MVC-Application)
+* [JPA Repository REST Exporter](wiki/JPA-Repository-REST-Exporter)
 * [JSONP Support](wiki/JSONP-Support-in-Spring-Data-REST)
-* <a href="wiki/Adding-custom-(de)serializers-to-Jackson's-ObjectMapper">Adding custom serializers to Jackson's ObjectMapper</a>
+* [Paging and Sorting](wiki/Paging-and-Sorting)
+* [Validation in Spring Data REST](wiki/Validation-in-Spring-Data-REST)
 
 ***
 
