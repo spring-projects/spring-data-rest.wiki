@@ -165,7 +165,7 @@ You can configure under what path, or whether a resource is exported at all, by 
 
 ### Using the rest-shell
 
-There is a command-line utility to make REST interaction easier. It includes history support and has helper commands to reduce the amount of typing you need to do to effect interactions with your REST services. It's called the `rest-shell`. You can download the binary package or the source from GitHub here: [https://github.com/jbrisbin/rest-shell](https://github.com/jbrisbin/rest-shell).
+There is a command-line utility to make REST interaction easier. It includes history support and has helper commands to reduce the amount of typing you need to do to effect interactions with your REST services. It's called the `rest-shell`. You can download the binary package or the source from GitHub here: [https://github.com/SpringSource/rest-shell](https://github.com/SpringSource/rest-shell).
 
 ### Discoverability
 
