@@ -21,7 +21,7 @@ If you pull up the list of `Person` links using your user agent (Javascript, for
 
 		curl -v -H "Accept: application/x-spring-data-compact+json" http://localhost:8080/people
 
-I'll get back the link objects I need to reference this entity again (this link is the same as the "self" link that appears in other places):
+I'll get back the link objects I need to reference this entity against (this link is the same as the "self" link that appears in other places):
 
 		{
 			"links" : [ {
