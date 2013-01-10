@@ -47,7 +47,7 @@ To add serializers, from your `setupModule` method implementation, do something 
 			SimpleDeserializers deserializers = new SimpleDeserializers();
 
 			serializers.addSerializer(MyEntity.class, new MyEntitySerializer());
-			deserializers.addDeserializer(MyEntity.class, mew MyEntityDeserializer());
+			deserializers.addDeserializer(MyEntity.class, new MyEntityDeserializer());
 
 			context.addSerializers(serializers);
 			context.addDeserializers(deserializers);
