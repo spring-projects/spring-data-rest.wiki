@@ -2,6 +2,8 @@
 
 There are six different events that the REST exporter emits throughout the process of working with an entity. Those are:
 
+* BeforeCreateEvent
+* AfterCreateEvent
 * BeforeSaveEvent
 * AfterSaveEvent
 * BeforeLinkSaveEvent
