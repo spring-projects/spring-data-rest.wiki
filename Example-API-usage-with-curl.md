@@ -2,7 +2,7 @@
 
 Here is some example usage of the REST API with `curl`. First we'll add a `Family`:
 
-    $ curl -v -d '{"surname" : "Doe"}' -H "Content-Type: application/json" http://localhost:8080/family
+    $ curl -X POST -v -d '{"surname" : "Doe"}' -H "Content-Type: application/json" http://localhost:8080/family
 
     HTTP/1.1 201 Created
     Location: http://localhost:8080/family/1
@@ -10,7 +10,7 @@ Here is some example usage of the REST API with `curl`. First we'll add a `Famil
 
 Now we'll add a `Person`:
 
-    $ curl -v -d '{"name" : "John Doe"}' -H "Content-Type: application/json" http://localhost:8080/people
+    $ curl -X POST -v -d '{"name" : "John Doe"}' -H "Content-Type: application/json" http://localhost:8080/people
 
     HTTP/1.1 201 Created
     Location: http://localhost:8080/people/1
