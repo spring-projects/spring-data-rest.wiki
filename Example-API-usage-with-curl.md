@@ -18,7 +18,7 @@ Now we'll add a `Person`:
 
 Now we'll add this person to the "Doe" family we added above:
 
-    $ curl -v -d 'http://localhost:8080/people/1' -H "Content-Type: text/uri-list" http://localhost:8080/family/1/members
+    $ curl -X POST -v -d 'http://localhost:8080/people/1' -H "Content-Type: text/uri-list" http://localhost:8080/family/1/members
 
     HTTP/1.1 201 Created
     Content-Length: 0
