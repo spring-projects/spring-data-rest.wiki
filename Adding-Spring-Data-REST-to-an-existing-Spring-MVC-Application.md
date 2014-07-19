@@ -4,7 +4,7 @@ If you have an existing Spring MVC application and you'd like to integrate Sprin
 
 Somewhere in your Spring MVC configuration (most likely where you configure your MVC resources) add a bean reference to the JavaConfig class that is responsible for configuring the `RepositoryRestController`. The class name is `org.springframework.data.rest.webmvc.RepositoryRestMvcConfiguration`. In XML this would look like:
 
-    <bean class="org.springframework.data.rest.webmvc.RepositoryRestMvcConfiguration"/>
+    <bean class="org.springframework.data.rest.webmvc.config.RepositoryRestMvcConfiguration"/>
 
 When your ApplicationContext comes across this bean definition it will bootstrap the necessary Spring MVC resources to fully-configure the controller for exporting the Repositories it finds in that ApplicationContext and any parent contexts.
 
