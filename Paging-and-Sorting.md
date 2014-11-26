@@ -46,8 +46,8 @@ The UA can use these values to keep track of where the paging stands in relation
 
 Spring Data REST also recognizes sorting parameters that will use the Repository sorting support.
 
-To have your results sorted on a particular property, add a `sort` URL parameter with the name of the property you want to sort the results on. You can control the direction of the sort by specifying a URL parameter composed of the property name plus `.dir` and setting that value to either `asc` or `desc`. The following would use the `findByNameStartsWith` query method defined on the `PersonRepository` for all `Person` entities with names starting with the letter "K" and add sort data that orders the results on the `name` property in descending order:
+To have your results sorted on a particular property, add a `sort` URL parameter with the name of the property you want to sort the results on. You can control the direction of the sort by appending a `,` to the the property name plus either `asc` or `desc`. The following would use the `findByNameStartsWith` query method defined on the `PersonRepository` for all `Person` entities with names starting with the letter "K" and add sort data that orders the results on the `name` property in descending order:
 
-    curl -v http://localhost:8080/people/search/nameStartsWith?name=K&sort=name&name.dir=desc
+    curl -v http://localhost:8080/people/search/nameStartsWith?name=K&sort=name,desc
 
 To sort the results by more than one property, keep adding as many `sort=PROPERTY` parameters as you need. They will be added to the `Pageable` in the order they appear in the query string.
