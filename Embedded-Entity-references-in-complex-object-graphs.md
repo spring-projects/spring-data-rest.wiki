@@ -50,10 +50,7 @@ If you present the user with, for example, a drop-down combo box of the `people.
 			"province": "MO",
 			"lines": ["1 W 1st St."],
 			"city": "Univille",
-			"person": {
-				"rel" : "people.Person",
-				"href" : "http://localhost:8080/people/1"
-			}
+			"person": "http://localhost:8080/people/1"
 		}
 
 You'll remember from the entity definition that the relationship between `Address` and `Person` is not optional. In that case, you'd simply include a JSON link object that refers to the entity you're interested in wherever that entity is supposed to appear. In this case, as the value of the "person" property. You can now POST this JSON to the server to create a new `Address` instance, with the "person" properly populated:
